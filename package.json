@@ -1,0 +1,65 @@
+{
+  "name": "yandex-vision-ocr-mcp",
+  "version": "0.2.0",
+  "description": "MCP server exposing Yandex Vision OCR (printed, handwritten, tables, markdown, math) for images and PDFs as tools for LLM clients.",
+  "type": "module",
+  "license": "MIT",
+  "author": "chupre",
+  "homepage": "https://github.com/chupre/yandex-vision-ocr-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chupre/yandex-vision-ocr-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chupre/yandex-vision-ocr-mcp/issues"
+  },
+  "keywords": [
+    "yandex",
+    "yandex-cloud",
+    "yandex-vision",
+    "ocr",
+    "vision",
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "claude-desktop",
+    "cursor",
+    "opencode",
+    "text-recognition",
+    "pdf-ocr",
+    "handwritten-text"
+  ],
+  "bin": {
+    "yandex-vision-ocr-mcp": "build/index.js"
+  },
+  "main": "build/index.js",
+  "files": [
+    "build",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node build/index.js",
+    "inspector": "npx @modelcontextprotocol/inspector node build/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^4.1.0"
+  }
+}
