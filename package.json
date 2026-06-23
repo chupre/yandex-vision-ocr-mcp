@@ -1,6 +1,6 @@
 {
   "name": "yandex-vision-ocr-mcp",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "MCP server exposing Yandex Vision OCR (printed, handwritten, tables, markdown, math) for images and PDFs as tools for LLM clients.",
   "type": "module",
   "license": "MIT",
